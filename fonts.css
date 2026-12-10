@@ -1,0 +1,29 @@
+/* ==========================================================
+   Your typefaces, as used in the books.
+   The files live in /fonts, so they also work on your iPhone.
+   Headings: GT Flexa Trial · Body: Euclid Circular A · Quotes: Canela Text Light Italic
+   (The trial fonts are missing a few punctuation marks, e.g. — “ ” : ; & — the
+   browser fills just those characters from Euclid Circular A.)
+   ========================================================== */
+
+@font-face { font-family: 'Euclid Circular A'; src: url('fonts/Euclid-Circular-A-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Euclid Circular A'; src: url('fonts/Euclid-Circular-A-Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Euclid Circular A'; src: url('fonts/Euclid-Circular-A-Medium.ttf') format('truetype'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'GT Flexa Trial'; src: url('fonts/GT-Flexa-Regular-Trial.otf') format('opentype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'GT Flexa Trial'; src: url('fonts/GT-Flexa-Medium-Trial.otf') format('opentype'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Canela Text Trial'; src: url('fonts/CanelaText-LightItalic-Trial.otf') format('opentype'); font-weight: 300; font-style: italic; font-display: swap; }
+
+:root {
+  --body:    'Euclid Circular A', system-ui, sans-serif;
+  --display: 'GT Flexa Trial', 'Euclid Circular A', system-ui, sans-serif;
+  --italic:  'Canela Text Trial', 'Euclid Circular A', Georgia, serif;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-kerning: normal;
+  font-synthesis: none;            /* never fake bold or italic: only the real cuts */
+  -webkit-text-size-adjust: 100%;
+}

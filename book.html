@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" class="like-landing">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>By Association</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="book.css">
+</head>
+<body>
+  <main class="grid" id="grid"></main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <img alt="">
+    <aside><p></p><span class="tag"></span></aside>
+    <button class="close" type="button">Close ✕</button>
+  </div>
+
+  <!-- the same two square sizes as the landing page -->
+  <script>window.SQUARES = 'landing'; window.UNSEEN_NAMES = true;   /* a weaver's name in every small square */</script>
+  <script src="glyphs.js"></script>
+  <script src="content.js"></script>
+  <script src="lines.js" onerror="window.LINES = {}"></script>
+  <script src="book.js"></script>
+</body>
+</html>
